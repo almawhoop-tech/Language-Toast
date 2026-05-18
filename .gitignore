@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.language_toast_data/
+build/
+dist/
+*.msix
+*.msixupload
+*.appx
+*.appxupload
